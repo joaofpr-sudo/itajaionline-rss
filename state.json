@@ -417,6 +417,21 @@
       "administrativa"
     ]
   },
+  "https://itajaionline.com.br/vaga/201729-auxiliar-administrativao": {
+    "url": "https://itajaionline.com.br/vaga/201729-auxiliar-administrativao",
+    "list_title": "Auxiliar Administrativa(o) Itajaí Hoje destaque",
+    "title": "Auxiliar Administrativa(o)",
+    "city": "Itajaí",
+    "description": "Empresa localizada no bairro Ressacada em Itajaí/SC contrata auxiliar administrativo(a), vaga ideal para primeiro -",
+    "published_at": "2026-12-03T21:10:41.092969+00:00",
+    "priority_score": 260,
+    "category": "ADMINISTRATIVO",
+    "matches": [
+      "auxiliar administrativo",
+      "administrativo",
+      "administrativa"
+    ]
+  },
   "https://itajaionline.com.br/vaga/192065-atendente-de-administrativo": {
     "url": "https://itajaionline.com.br/vaga/192065-atendente-de-administrativo",
     "list_title": "Atendente de Administrativo Itajaí Hoje destaque",
@@ -742,6 +757,21 @@
       "administrativa",
       "rotinas administrativas",
       "fiscal"
+    ]
+  },
+  "https://itajaionline.com.br/vaga/201752-analista-senior-contabilidade-de-folha-rh": {
+    "url": "https://itajaionline.com.br/vaga/201752-analista-senior-contabilidade-de-folha-rh",
+    "list_title": "Analista Sênior - Contabilidade de Folha (RH) Itajaí/sc Hoje",
+    "title": "Analista Sênior - Contabilidade de Folha (RH)",
+    "city": "Itajaí/sc",
+    "description": "CONHEÇA A EMPRESA CONTRATANTE:",
+    "published_at": "2026-12-03T21:10:52.246333+00:00",
+    "priority_score": 235,
+    "category": "ADMINISTRATIVO",
+    "matches": [
+      "contabilidade",
+      "contabil",
+      "rh"
     ]
   },
   "https://itajaionline.com.br/vaga/201630-gerente-financeirorh": {
@@ -1430,35 +1460,6 @@
     "matches": [
       "financeiro",
       "assistente financeiro"
-    ]
-  },
-  "https://itajaionline.com.br/vaga/201040-auxiliar-administrativo-rh": {
-    "url": "https://itajaionline.com.br/vaga/201040-auxiliar-administrativo-rh",
-    "list_title": "Auxiliar Administrativo RH ITAJAÍ, CENTRO. Hoje",
-    "title": "Auxiliar Administrativo RH",
-    "city": "ITAJAÍ, CENTRO.",
-    "description": "Sobre a vaga",
-    "published_at": "2026-11-17T21:21:43.866735+00:00",
-    "priority_score": 230,
-    "category": "ADMINISTRATIVO",
-    "matches": [
-      "auxiliar administrativo",
-      "administrativo",
-      "rh"
-    ]
-  },
-  "https://itajaionline.com.br/vaga/199626-auxiliar-financeiro": {
-    "url": "https://itajaionline.com.br/vaga/199626-auxiliar-financeiro",
-    "list_title": "Auxiliar Financeiro Itajaí Hoje",
-    "title": "Auxiliar Financeiro",
-    "city": "Itajaí",
-    "description": "Auxiliar Financeiro",
-    "published_at": "2026-10-19T20:51:07.920478+00:00",
-    "priority_score": 230,
-    "category": "FINANCEIRO",
-    "matches": [
-      "financeiro",
-      "auxiliar financeiro"
     ]
   }
 }
