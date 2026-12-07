@@ -759,6 +759,21 @@
       "fiscal"
     ]
   },
+  "https://itajaionline.com.br/vaga/201851-assistente-administrativorh": {
+    "url": "https://itajaionline.com.br/vaga/201851-assistente-administrativorh",
+    "list_title": "Assistente Administrativo/RH Itajaí Hoje",
+    "title": "Assistente Administrativo/RH",
+    "city": "Itajaí",
+    "description": "VAGA – ASSISTENTE ADMINISTRATIVO/RH",
+    "published_at": "2026-12-07T16:18:50.905405+00:00",
+    "priority_score": 235,
+    "category": "ADMINISTRATIVO",
+    "matches": [
+      "assistente administrativo",
+      "administrativo",
+      "rh"
+    ]
+  },
   "https://itajaionline.com.br/vaga/201752-analista-senior-contabilidade-de-folha-rh": {
     "url": "https://itajaionline.com.br/vaga/201752-analista-senior-contabilidade-de-folha-rh",
     "list_title": "Analista Sênior - Contabilidade de Folha (RH) Itajaí/sc Hoje",
@@ -1446,20 +1461,6 @@
       "assistente administrativo",
       "administrativo",
       "rh"
-    ]
-  },
-  "https://itajaionline.com.br/vaga/197440-assistente-financeiro": {
-    "url": "https://itajaionline.com.br/vaga/197440-assistente-financeiro",
-    "list_title": "ASSISTENTE FINANCEIRO Balneário Pi&ccedi(...) Hoje",
-    "title": "ASSISTENTE FINANCEIRO",
-    "city": "Balneário Piçarras",
-    "description": "VAGA ABERTA PARA",
-    "published_at": "2026-09-09T18:45:52.455487+00:00",
-    "priority_score": 235,
-    "category": "FINANCEIRO",
-    "matches": [
-      "financeiro",
-      "assistente financeiro"
     ]
   }
 }
