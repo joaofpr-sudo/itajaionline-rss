@@ -759,6 +759,20 @@
       "fiscal"
     ]
   },
+  "https://itajaionline.com.br/vaga/201878-assistente-financeiro": {
+    "url": "https://itajaionline.com.br/vaga/201878-assistente-financeiro",
+    "list_title": "assistente financeiro itajai Hoje",
+    "title": "assistente financeiro",
+    "city": "itajai",
+    "description": "Fechamento de caixa;",
+    "published_at": "2026-12-08T05:17:42.977128+00:00",
+    "priority_score": 235,
+    "category": "FINANCEIRO",
+    "matches": [
+      "financeiro",
+      "assistente financeiro"
+    ]
+  },
   "https://itajaionline.com.br/vaga/201851-assistente-administrativorh": {
     "url": "https://itajaionline.com.br/vaga/201851-assistente-administrativorh",
     "list_title": "Assistente Administrativo/RH Itajaí Hoje",
@@ -1446,21 +1460,6 @@
     "matches": [
       "financeiro",
       "assistente financeiro"
-    ]
-  },
-  "https://itajaionline.com.br/vaga/197766-assistente-administrativo-rh-e-frota": {
-    "url": "https://itajaionline.com.br/vaga/197766-assistente-administrativo-rh-e-frota",
-    "list_title": "ASSISTENTE ADMINISTRATIVO – RH E FROTA ITAJAI Hoje",
-    "title": "ASSISTENTE ADMINISTRATIVO – RH E FROTA",
-    "city": "ITAJAI",
-    "description": "ASSISTENTE ADMINISTRATIVO – RH E FROTA",
-    "published_at": "2026-09-15T20:03:33.942748+00:00",
-    "priority_score": 235,
-    "category": "ADMINISTRATIVO",
-    "matches": [
-      "assistente administrativo",
-      "administrativo",
-      "rh"
     ]
   }
 }
