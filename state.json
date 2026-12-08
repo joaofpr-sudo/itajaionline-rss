@@ -759,6 +759,20 @@
       "fiscal"
     ]
   },
+  "https://itajaionline.com.br/vaga/201902-assistente-financeiro": {
+    "url": "https://itajaionline.com.br/vaga/201902-assistente-financeiro",
+    "list_title": "ASSISTENTE FINANCEIRO ITAJAÍ Hoje",
+    "title": "ASSISTENTE FINANCEIRO",
+    "city": "ITAJAÍ",
+    "description": "Atividades:",
+    "published_at": "2026-12-08T16:59:19.074572+00:00",
+    "priority_score": 235,
+    "category": "FINANCEIRO",
+    "matches": [
+      "financeiro",
+      "assistente financeiro"
+    ]
+  },
   "https://itajaionline.com.br/vaga/201878-assistente-financeiro": {
     "url": "https://itajaionline.com.br/vaga/201878-assistente-financeiro",
     "list_title": "assistente financeiro itajai Hoje",
@@ -1446,20 +1460,6 @@
     "matches": [
       "financeiro",
       "analista financeiro"
-    ]
-  },
-  "https://itajaionline.com.br/vaga/198142-assistente-financeiro": {
-    "url": "https://itajaionline.com.br/vaga/198142-assistente-financeiro",
-    "list_title": "Assistente financeiro Itajaí Hoje",
-    "title": "Assistente financeiro",
-    "city": "Itajaí",
-    "description": "Vaga Assistente Financeiro",
-    "published_at": "2026-09-22T16:11:56.921613+00:00",
-    "priority_score": 235,
-    "category": "FINANCEIRO",
-    "matches": [
-      "financeiro",
-      "assistente financeiro"
     ]
   }
 }
