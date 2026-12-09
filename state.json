@@ -1,4 +1,21 @@
 {
+  "https://itajaionline.com.br/vaga/201984-assistente-financeiro": {
+    "url": "https://itajaionline.com.br/vaga/201984-assistente-financeiro",
+    "list_title": "Assistente Financeiro Itajaí Hoje",
+    "title": "Assistente Financeiro",
+    "city": "Itajaí",
+    "description": "Buscamos um profissional para atuar nas rotinas financeiras, com foco em contas a receber, crédito e cobrança, contribuindo para a eficiência e a qualidade dos processos do setor.",
+    "published_at": "2026-12-09T15:13:59.810967+00:00",
+    "priority_score": 575,
+    "category": "FINANCEIRO",
+    "matches": [
+      "financeiro",
+      "financeira",
+      "contas a receber",
+      "assistente financeiro",
+      "cobrança"
+    ]
+  },
   "https://itajaionline.com.br/vaga/197272-assistente-financeiro-ctas-a-receber": {
     "url": "https://itajaionline.com.br/vaga/197272-assistente-financeiro-ctas-a-receber",
     "list_title": "Assistente Financeiro - Ctas a Receber Itajaí Hoje destaque",
@@ -1446,20 +1463,6 @@
     "matches": [
       "financeiro",
       "assistente financeiro"
-    ]
-  },
-  "https://itajaionline.com.br/vaga/198501-analista-financeiro": {
-    "url": "https://itajaionline.com.br/vaga/198501-analista-financeiro",
-    "list_title": "ANALISTA FINANCEIRO Itajaí Hoje",
-    "title": "ANALISTA FINANCEIRO",
-    "city": "Itajaí",
-    "description": "Vaga: Analista Financeiro",
-    "published_at": "2026-09-28T23:56:45.135908+00:00",
-    "priority_score": 235,
-    "category": "FINANCEIRO",
-    "matches": [
-      "financeiro",
-      "analista financeiro"
     ]
   }
 }
