@@ -173,6 +173,21 @@
       "analista financeiro"
     ]
   },
+  "https://itajaionline.com.br/vaga/202106-auxiliar-financeiro": {
+    "url": "https://itajaionline.com.br/vaga/202106-auxiliar-financeiro",
+    "list_title": "Auxiliar financeiro Itajaí Hoje",
+    "title": "Auxiliar financeiro",
+    "city": "Itajaí",
+    "description": "Estamos em busca de um profissional para integrar nossa equipe de BPO Financeiro, auxiliando na gestão financeira de empresas de diferentes segmentos e contribuindo para a organização, confiabilidade e eficiência das operações de nossos clientes.",
+    "published_at": "2026-12-12T04:04:10.645183+00:00",
+    "priority_score": 350,
+    "category": "FINANCEIRO",
+    "matches": [
+      "financeiro",
+      "financeira",
+      "auxiliar financeiro"
+    ]
+  },
   "https://itajaionline.com.br/vaga/200458-assistente-administrativo-bairro-brilhante": {
     "url": "https://itajaionline.com.br/vaga/200458-assistente-administrativo-bairro-brilhante",
     "list_title": "Assistente Administrativo - Bairro Brilhante Itajaí Hoje",
@@ -1449,20 +1464,6 @@
     "matches": [
       "financeiro",
       "analista financeiro"
-    ]
-  },
-  "https://itajaionline.com.br/vaga/198727-assistente-financeiro": {
-    "url": "https://itajaionline.com.br/vaga/198727-assistente-financeiro",
-    "list_title": "ASSISTENTE FINANCEIRO ITAJAÍ Hoje",
-    "title": "ASSISTENTE FINANCEIRO",
-    "city": "ITAJAÍ",
-    "description": "Descrição da Vaga: Assistente Financeiro",
-    "published_at": "2026-10-01T19:31:20.539275+00:00",
-    "priority_score": 235,
-    "category": "FINANCEIRO",
-    "matches": [
-      "financeiro",
-      "assistente financeiro"
     ]
   }
 }
