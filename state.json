@@ -674,6 +674,20 @@
       "fiscal"
     ]
   },
+  "https://itajaionline.com.br/vaga/202188-auxiliar-administrativo": {
+    "url": "https://itajaionline.com.br/vaga/202188-auxiliar-administrativo",
+    "list_title": "AUXILIAR ADMINISTRATIVO Itajaí Hoje",
+    "title": "AUXILIAR ADMINISTRATIVO",
+    "city": "Itajaí",
+    "description": "QUANTIDADE DE VAGAS: 01. ATRIBUIÇÕES: organizar e arquivar documentos administrativos, atender chamadas telefônicas e direcionar aos responsáveis, apoiar na gestão de estoque de materias de escritório, atualizar planilhas de controle interno, manter o controle de correspondência recebidas e enviadas, preparar relatórios administrativos conforme demanda, apoiar na organização de eventos internos, realizar o cadastro de novos fornecedores no sistema, colaborar na atualização de políticas e procedimentos admistrativos, controlar a agenda de reuniões e compromissos da equipe, elaborar comunicados internos sob supervisão, garantir a atualização dos dados no sistema de gestão ERP, assitir na elaboração de contratos e outros documentos legais, acompanhar e responder e-mails administrativos, apoiar em atividades de contas a pagar e receber, contribuir para a melhoria continua dos processos administrativos . REQUISITOS: conhecimento em pacote office, processos administrativos, organização, comunicação, atenção aos detalhes, proatividade, responsabilidade, trabalho em equipe, conhecimento básico em inteligência artificial . ESCOLARIDADE: Ensino superior. EXPERIÊNCIA: sim . CNH: Não. SEGMENTO DA EMPRESA: Preventivos contra incêndio/ materiais elétricos. TURNO DE TRABALHO: Diurno. SALÁRIO: A combinar. BENEFÍCIOS: catão alimentação/ plano odontológico/segura de vida . BAIRRO: Cordeiros.",
+    "published_at": "2026-12-15T10:03:31.719936+00:00",
+    "priority_score": 245,
+    "category": "FINANCEIRO",
+    "matches": [
+      "contas a pagar e receber",
+      "contas a pagar"
+    ]
+  },
   "https://itajaionline.com.br/vaga/201507-tecnico-de-seguranca-do-trabalho": {
     "url": "https://itajaionline.com.br/vaga/201507-tecnico-de-seguranca-do-trabalho",
     "list_title": "Técnico de Segurança do Trabalho Itajaí Hoje",
@@ -789,6 +803,20 @@
       "administrativa",
       "rotinas administrativas",
       "fiscal"
+    ]
+  },
+  "https://itajaionline.com.br/vaga/202158-gerente-financeiro-e-controladoria": {
+    "url": "https://itajaionline.com.br/vaga/202158-gerente-financeiro-e-controladoria",
+    "list_title": "GERENTE FINANCEIRO E CONTROLADORIA Itajaí Hoje",
+    "title": "GERENTE FINANCEIRO E CONTROLADORIA",
+    "city": "Itajaí",
+    "description": "GERENTE FINANCEIRO E CONTROLADORIA",
+    "published_at": "2026-12-15T10:03:37.610601+00:00",
+    "priority_score": 235,
+    "category": "FINANCEIRO",
+    "matches": [
+      "financeiro",
+      "gerente financeiro"
     ]
   },
   "https://itajaionline.com.br/vaga/202067-assistente-financeiroadministrativo-trading": {
@@ -1436,34 +1464,6 @@
     "matches": [
       "financeiro",
       "assistente financeiro"
-    ]
-  },
-  "https://itajaionline.com.br/vaga/198857-assistente-financeiro": {
-    "url": "https://itajaionline.com.br/vaga/198857-assistente-financeiro",
-    "list_title": "Assistente Financeiro Itajaí Hoje",
-    "title": "Assistente Financeiro",
-    "city": "Itajaí",
-    "description": "Buscamos um(a) Assistente para integrar nosso time e contribuir com as rotinas que garantem o bom funcionamento das nossas operações logísticas.",
-    "published_at": "2026-10-05T21:41:07.208716+00:00",
-    "priority_score": 235,
-    "category": "FINANCEIRO",
-    "matches": [
-      "financeiro",
-      "assistente financeiro"
-    ]
-  },
-  "https://itajaionline.com.br/vaga/198833-analista-financeiro": {
-    "url": "https://itajaionline.com.br/vaga/198833-analista-financeiro",
-    "list_title": "Analista financeiro Itajaí Hoje",
-    "title": "Analista financeiro",
-    "city": "Itajaí",
-    "description": "🚀 VAGA: AUXILIAR COMERCIAL SDR",
-    "published_at": "2026-10-05T14:44:23.406161+00:00",
-    "priority_score": 235,
-    "category": "FINANCEIRO",
-    "matches": [
-      "financeiro",
-      "analista financeiro"
     ]
   }
 }
