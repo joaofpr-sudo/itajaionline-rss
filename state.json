@@ -820,6 +820,20 @@
       "fiscal"
     ]
   },
+  "https://itajaionline.com.br/vaga/202245-analista-financeiro-pleno": {
+    "url": "https://itajaionline.com.br/vaga/202245-analista-financeiro-pleno",
+    "list_title": "ANALISTA FINANCEIRO PLENO ITAJAÍ Hoje",
+    "title": "ANALISTA FINANCEIRO PLENO",
+    "city": "ITAJAÍ",
+    "description": "ANALISTA FINANCEIRO",
+    "published_at": "2026-12-16T15:40:14.419198+00:00",
+    "priority_score": 235,
+    "category": "FINANCEIRO",
+    "matches": [
+      "financeiro",
+      "analista financeiro"
+    ]
+  },
   "https://itajaionline.com.br/vaga/202158-gerente-financeiro-e-controladoria": {
     "url": "https://itajaionline.com.br/vaga/202158-gerente-financeiro-e-controladoria",
     "list_title": "GERENTE FINANCEIRO E CONTROLADORIA Itajaí Hoje",
@@ -1451,20 +1465,6 @@
     "matches": [
       "financeiro",
       "analista financeiro"
-    ]
-  },
-  "https://itajaionline.com.br/vaga/199287-supervisor-financeiro": {
-    "url": "https://itajaionline.com.br/vaga/199287-supervisor-financeiro",
-    "list_title": "SUPERVISOR FINANCEIRO ITAJAI Hoje",
-    "title": "SUPERVISOR FINANCEIRO",
-    "city": "ITAJAI",
-    "description": "📢 Oportunidade de Trabalho – IMPORTADORA MARES",
-    "published_at": "2026-10-13T21:18:56.157466+00:00",
-    "priority_score": 235,
-    "category": "FINANCEIRO",
-    "matches": [
-      "financeiro",
-      "supervisor financeiro"
     ]
   }
 }
