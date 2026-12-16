@@ -479,6 +479,21 @@
       "rotinas administrativas"
     ]
   },
+  "https://itajaionline.com.br/vaga/202213-auxiliarassistente-fiscal": {
+    "url": "https://itajaionline.com.br/vaga/202213-auxiliarassistente-fiscal",
+    "list_title": "Auxiliar/Assistente Fiscal Itajai Hoje",
+    "title": "Auxiliar/Assistente Fiscal",
+    "city": "Itajai",
+    "description": "Somos um escritório de contabilidade localizado no Centro de Itajaí/SC. Estamos contratando profissionais para atuar no departamento fiscal.",
+    "published_at": "2026-12-16T04:44:36.521199+00:00",
+    "priority_score": 250,
+    "category": "ADMINISTRATIVO",
+    "matches": [
+      "contabilidade",
+      "contabil",
+      "fiscal"
+    ]
+  },
   "https://itajaionline.com.br/vaga/201449-analista-fiscal-subcoordenadora-02-vagas": {
     "url": "https://itajaionline.com.br/vaga/201449-analista-fiscal-subcoordenadora-02-vagas",
     "list_title": "Analista Fiscal (Subcoordenador/a) - 02 vagas Itajaí - SC Hoje",
@@ -1450,20 +1465,6 @@
     "matches": [
       "financeiro",
       "supervisor financeiro"
-    ]
-  },
-  "https://itajaionline.com.br/vaga/199130-assistente-financeiro": {
-    "url": "https://itajaionline.com.br/vaga/199130-assistente-financeiro",
-    "list_title": "ASSISTENTE FINANCEIRO ITAJAI Hoje",
-    "title": "ASSISTENTE FINANCEIRO",
-    "city": "ITAJAI",
-    "description": "💚 VAGA: ASSISTENTE FINANCEIRO",
-    "published_at": "2026-10-09T15:17:23.205892+00:00",
-    "priority_score": 235,
-    "category": "FINANCEIRO",
-    "matches": [
-      "financeiro",
-      "assistente financeiro"
     ]
   }
 }
