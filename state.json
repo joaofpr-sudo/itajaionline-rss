@@ -173,6 +173,22 @@
       "analista financeiro"
     ]
   },
+  "https://itajaionline.com.br/vaga/202396-assistente-administrativo-escala-12x36": {
+    "url": "https://itajaionline.com.br/vaga/202396-assistente-administrativo-escala-12x36",
+    "list_title": "ASSISTENTE ADMINISTRATIVO - ESCALA 12X36 ITAJAI SC Hoje",
+    "title": "ASSISTENTE ADMINISTRATIVO - ESCALA 12X36",
+    "city": "ITAJAI SC",
+    "description": "Rotinas administrativas de atendimento e suporte de clientes remotamente.",
+    "published_at": "2026-12-22T15:43:31.828841+00:00",
+    "priority_score": 350,
+    "category": "ADMINISTRATIVO",
+    "matches": [
+      "assistente administrativo",
+      "administrativo",
+      "administrativa",
+      "rotinas administrativas"
+    ]
+  },
   "https://itajaionline.com.br/vaga/202106-auxiliar-financeiro": {
     "url": "https://itajaionline.com.br/vaga/202106-auxiliar-financeiro",
     "list_title": "Auxiliar financeiro Itajaí Hoje",
@@ -1451,20 +1467,6 @@
     "matches": [
       "financeiro",
       "assistente financeiro"
-    ]
-  },
-  "https://itajaionline.com.br/vaga/199360-analista-financeiro-jr": {
-    "url": "https://itajaionline.com.br/vaga/199360-analista-financeiro-jr",
-    "list_title": "Analista Financeiro JR Itajaí Hoje",
-    "title": "Analista Financeiro JR",
-    "city": "Itajaí",
-    "description": "Sobre a oportunidade",
-    "published_at": "2026-10-14T19:23:15.400088+00:00",
-    "priority_score": 235,
-    "category": "FINANCEIRO",
-    "matches": [
-      "financeiro",
-      "analista financeiro"
     ]
   }
 }
